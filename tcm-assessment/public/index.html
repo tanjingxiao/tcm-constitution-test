@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TCM Body Constitution Assessment</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>TCM Body Constitution Assessment</h1>
+            <p>Traditional Chinese Medicine Assessment for Western/Middle Eastern Users</p>
+        </header>
+        
+        <main>
+            <form id="assessmentForm">
+                <section class="personal-info">
+                    <h2>Personal Information</h2>
+                    
+                    <div class="form-group">
+                        <label for="age">Age</label>
+                        <select id="age" name="age" required>
+                            <option value="">Select your age</option>
+                            <option value="18-25">18-25</option>
+                            <option value="26-35">26-35</option>
+                            <option value="36-45">36-45</option>
+                            <option value="46-55">46-55</option>
+                            <option value="56+">56+</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Gender</label>
+                        <div class="gender-options">
+                            <label><input type="radio" name="gender" value="male" required> Male</label>
+                            <label><input type="radio" name="gender" value="female" required> Female</label>
+                        </div>
+                    </div>
+                </section>
+                
+                <section class="questions">
+                    <h2>Constitution Assessment</h2>
+                    
+                    <!-- Question 1 -->
+                    <div class="question">
+                        <p class="question-text">1. How do you feel about cold temperatures?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q1" value="0" required> I feel comfortable in cold weather</label>
+                            <label><input type="radio" name="q1" value="1"> I feel slightly uncomfortable in cold weather</label>
+                            <label><input type="radio" name="q1" value="2"> I feel very uncomfortable in cold weather</label>
+                            <label><input type="radio" name="q1" value="3"> I can't tolerate cold weather at all</label>
+                        </div>
+                    </div>
+                    
+                    <!-- Question 2 -->
+                    <div class="question">
+                        <p class="question-text">2. How is your energy level throughout the day?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q2" value="0" required> I have plenty of energy all day</label>
+                            <label><input type="radio" name="q2" value="1"> I have moderate energy levels</label>
+                            <label><input type="radio" name="q2" value="2"> I often feel tired</label>
+                            <label><input type="radio" name="q2" value="3"> I feel exhausted most of the time</label>
+                        </div>
+                    </div>
+                    
+                    <!-- Question 3 -->
+                    <div class="question">
+                        <p class="question-text">3. How would you describe your body type?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q3" value="0" required> Slim and well-proportioned</label>
+                            <label><input type="radio" name="q3" value="1"> Slightly overweight</label>
+                            <label><input type="radio" name="q3" value="2"> Moderately overweight</label>
+                            <label><input type="radio" name="q3" value="3"> Significantly overweight</label>
+                        </div>
+                    </div>
+                    
+                    <!-- Question 4 -->
+                    <div class="question">
+                        <p class="question-text">4. How is your sleep quality?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q4" value="0" required> I sleep well and wake up refreshed</label>
+                            <label><input type="radio" name="q4" value="1"> I sleep reasonably well</label>
+                            <label><input type="radio" name="q4" value="2"> I have occasional sleep problems</label>
+                            <label><input type="radio" name="q4" value="3"> I have frequent sleep problems</label>
+                        </div>
+                    </div>
+                    
+                    <!-- Question 5 -->
+                    <div class="question">
+                        <p class="question-text">5. How is your digestion?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q5" value="0" required> My digestion is good</label>
+                            <label><input type="radio" name="q5" value="1"> I have occasional digestive issues</label>
+                            <label><input type="radio" name="q5" value="2"> I have frequent digestive issues</label>
+                            <label><input type="radio" name="q5" value="3"> My digestion is poor most of the time</label>
+                        </div>
+                    </div>
+                    
+                    <!-- Question 6 -->
+                    <div class="question">
+                        <p class="question-text">6. How do you feel about hot temperatures?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q6" value="0" required> I feel comfortable in hot weather</label>
+                            <label><input type="radio" name="q6" value="1"> I feel slightly uncomfortable in hot weather</label>
+                            <label><input type="radio" name="q6" value="2"> I feel very uncomfortable in hot weather</label>
+                            <label><input type="radio" name="q6" value="3"> I can't tolerate hot weather at all</label>
+                        </div>
+                    </div>
+                    
+                    <!-- Question 7 -->
+                    <div class="question">
+                        <p class="question-text">7. How is your thirst level?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q7" value="0" required> I feel normally thirsty</label>
+                            <label><input type="radio" name="q7" value="1"> I feel slightly more thirsty than normal</label>
+                            <label><input type="radio" name="q7" value="2"> I feel very thirsty most of the time</label>
+                            <label><input type="radio" name="q7" value="3"> I feel extremely thirsty all the time</label>
+                        </div>
+                    </div>
+                    
+                    <!-- Question 8 -->
+                    <div class="question">
+                        <p class="question-text">8. How is your skin condition?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q8" value="0" required> My skin is normal and balanced</label>
+                            <label><input type="radio" name="q8" value="1"> My skin is slightly dry</label>
+                            <label><input type="radio" name="q8" value="2"> My skin is very dry</label>
+                            <label><input type="radio" name="q8" value="3"> My skin is extremely dry and flaky</label>
+                        </div>
+                    </div>
+                    
+                    <!-- Question 9 -->
+                    <div class="question">
+                        <p class="question-text">9. How is your mood?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q9" value="0" required> I feel calm and balanced</label>
+                            <label><input type="radio" name="q9" value="1"> I occasionally feel anxious or stressed</label>
+                            <label><input type="radio" name="q9" value="2"> I frequently feel anxious or stressed</label>
+                            <label><input type="radio" name="q9" value="3"> I feel anxious or stressed most of the time</label>
+                        </div>
+                    </div>
+                    
+                    <!-- Question 10 -->
+                    <div class="question">
+                        <p class="question-text">10. How is your appetite?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q10" value="0" required> I have a normal appetite</label>
+                            <label><input type="radio" name="q10" value="1"> My appetite is slightly reduced</label>
+                            <label><input type="radio" name="q10" value="2"> My appetite is significantly reduced</label>
+                            <label><input type="radio" name="q10" value="3"> I have almost no appetite</label>
+                        </div>
+                    </div>
+                </section>
+                
+                <div class="submit-section">
+                    <button type="submit" id="submitBtn">Submit Assessment</button>
+                    <div id="errorMessage" class="error-message"></div>
+                </div>
+            </form>
+        </main>
+        
+        <footer>
+            <p>&copy; 2026 TCM Body Constitution Assessment</p>
+        </footer>
+    </div>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
